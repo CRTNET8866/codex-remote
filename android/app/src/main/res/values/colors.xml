@@ -1,0 +1,15 @@
+<resources>
+    <color name="brand">#10A37F</color>
+    <color name="brand_dark">#0B7A5F</color>
+    <color name="bg">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="user_bubble">#10A37F</color>
+    <color name="agent_bubble">#F0F4F8</color>
+    <color name="text_primary">#1F2328</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="status_running">#10A37F</color>
+    <color name="status_error">#DC2626</color>
+    <color name="status_idle_color">#6B7280</color>
+    <color name="ic_launcher_background">#10A37F</color>
+</resources>

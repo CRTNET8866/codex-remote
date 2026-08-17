@@ -1,0 +1,18 @@
+﻿# Gradle / Android
+android/.gradle/
+android/**/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 本机运行时数据（不要提交）
+.gradle-home/
+.tools/
+.avd/
+.avd-data/
+scratch/
+work/
