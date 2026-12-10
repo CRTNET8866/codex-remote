@@ -75,6 +75,8 @@ powershell -ExecutionPolicy Bypass -File pc\start-codex-remote.ps1
 
 ```powershell
 # 1) 先配置服务器信息（服务器IP、SSH账号、密码、端口）
+
+[![支持作者](https://img.shields.io/badge/支持作者-来%20KE1%20工具站-ff6b6b?style=flat-square)](https://ketool.club/?from=github-codex-remote)
 #    配置文件：~\.codex\remote\server-config.json
 #    示例见下方“公网模式配置”
 
@@ -173,6 +175,14 @@ codex app-server --listen ws://0.0.0.0:8765 --ws-auth capability-token --ws-toke
 - 服务器→客户端通知：`thread/started`、`thread/status/changed`、`turn/started`、`item/agentMessage/delta`、`turn/completed` 等
 - 审批：服务器发 `item/commandExecution/requestApproval` 等（带 id），客户端回 `{id, result}`
 - 完整协议定义可用 `codex app-server generate-ts --experimental --out <dir>` 生成
+
+## 支持作者
+
+这个项目是 MIT 开源、完全免费的。如果它帮你省了时间，欢迎来 **[KE1 工具站](https://ketool.club/?from=github-codex-remote)** 看看 ——
+那里有几个我每天在用的工具：教育教学资源下载、琴谱下载、PDF 加水印，免费的直接用，
+付费的按积分算，就当请我喝杯咖啡。
+
+不花钱的支持同样有用：⭐ Star 这个仓库、提 Issue 报 Bug、把项目转给用得上的人。
 
 ## License
 
